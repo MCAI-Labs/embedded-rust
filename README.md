@@ -1,5 +1,7 @@
 # 🔌 嵌入式 · 沐宸AI
 
+[沐宸AI 技术网站](https://mcai-labs.github.io/) · [Rust 嵌入式专栏](https://mcai-labs.github.io/embedded-rust/) · [在线阅读 ER-001](https://mcai-labs.github.io/embedded-rust/er-001/)
+
 从认识单片机到做一块智慧屏。手边没有开发板，也可以先在电脑上验证显示算法。涉及烧录的步骤需要核对具体板型。
 
 **第一课 · [ER-001　智慧屏省下 48 字节，要多写几次？](09-graphics/er-001-screen-refresh/)**
