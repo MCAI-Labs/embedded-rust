@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["09-graphics/er-001-screen-refresh", "shared"]
